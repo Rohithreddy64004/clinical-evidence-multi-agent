@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "expected_eligibility": {
+    "SYN001": "include",
+    "SYN002": "include",
+    "SYN003": "needs_review",
+    "SYN004": "exclude",
+    "SYN005": "exclude",
+    "SYN006": "exclude",
+    "SYN007": "exclude",
+    "SYN008": "include"
+  }
+}
